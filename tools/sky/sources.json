@@ -1,0 +1,24 @@
+{
+ "sources": [
+  {
+   "id": "bsc5",
+   "file": "bsc5.dat.gz",
+   "title": "Yale Bright Star Catalogue, 5th revised edition (BSC5)",
+   "author": "Hoffleit, D. and Warren, W. H. Jr., 1991",
+   "page": "http://tdc-www.harvard.edu/catalogs/bsc5.html",
+   "url": "http://tdc-www.harvard.edu/catalogs/bsc5.dat.gz",
+   "licence": "public domain",
+   "sha256": "0471ced07fc241e625613baa689b2fa5f4b59fd733f731003e57d2d436036cdb"
+  },
+  {
+   "id": "milkyway",
+   "file": "milkyway_2020_4k.exr",
+   "title": "Deep Star Maps 2020 (milkyway_2020_4k.exr, 4096 x 2048)",
+   "author": "NASA/Goddard Space Flight Center Scientific Visualization Studio; Gaia DR2: ESA/Gaia/DPAC",
+   "page": "https://svs.gsfc.nasa.gov/4851",
+   "url": "https://svs.gsfc.nasa.gov/vis/a000000/a004800/a004851/milkyway_2020_4k.exr",
+   "licence": "NASA SVS, credit required",
+   "sha256": "2eb802d6e68d170b410f766c7fec07f7518619f6b6708fdc81e9302d93e74fdb"
+  }
+ ]
+}

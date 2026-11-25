@@ -1,0 +1,98 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 175c5cd7099774c7eb22b5bcb86aacd2, type: 3}
+  m_Name: SoundBank
+  m_EditorClassIdentifier: LaisseLeLisse.Runtime::LaisseLeLisse.SoundBank
+  Seas:
+  - Waves:
+    - {fileID: 8300000, guid: 5a321fab03d3f429bb70081392b20003, type: 3}
+    - {fileID: 8300000, guid: 2c948751ecca24fd294d001e26d73f73, type: 3}
+    - {fileID: 8300000, guid: 5417aea97c32c4a429ed98cfdbc57aa5, type: 3}
+    - {fileID: 8300000, guid: fe707aeb120154dce961a12aef47569f, type: 3}
+    - {fileID: 8300000, guid: a7d6fa52722a949a1b9e23c906b51653, type: 3}
+    - {fileID: 8300000, guid: 47efea5bbff1e47d982c669da2053a2a, type: 3}
+    - {fileID: 8300000, guid: 2471e7c2988b741c3a1549d7f953f57f, type: 3}
+    - {fileID: 8300000, guid: 63e3b5e0e23a048db8c8c663a4d682b0, type: 3}
+    Far: {fileID: 8300000, guid: c30f7d6352c7d45e1a0ca82b8746091d, type: 3}
+  - Waves:
+    - {fileID: 8300000, guid: a59b76d276c0c43eba31b29a7ca28f20, type: 3}
+    - {fileID: 8300000, guid: 5ec77732dd3a84c53b5ab944fe447c14, type: 3}
+    - {fileID: 8300000, guid: 042885d02e54344119189de0b920749b, type: 3}
+    - {fileID: 8300000, guid: 6090c31b1ccbb4fa791df7dc712fa4af, type: 3}
+    - {fileID: 8300000, guid: 539643d3c08be40c28342eed62ea5f77, type: 3}
+    - {fileID: 8300000, guid: 53545e6100d20449c90f0971664d5f00, type: 3}
+    - {fileID: 8300000, guid: 7afe785de33a54d5a9835d31a8c0ae46, type: 3}
+    - {fileID: 8300000, guid: cbf02bc9a84914d98b978547349fd404, type: 3}
+    Far: {fileID: 8300000, guid: c1ed63ad092d847f3a877926b6498e9e, type: 3}
+  - Waves:
+    - {fileID: 8300000, guid: acb0dd9328a404f548222c09134206e4, type: 3}
+    - {fileID: 8300000, guid: 42cd470f179714130a70b698788bdf53, type: 3}
+    - {fileID: 8300000, guid: 4d6cf4e03fcc04060833c06e26fc7e45, type: 3}
+    - {fileID: 8300000, guid: 46e5ecc2b05894fbea7126558a7844c9, type: 3}
+    - {fileID: 8300000, guid: 9d956573ad9bb4d189d227730bb50a4b, type: 3}
+    - {fileID: 8300000, guid: 34b631503f94d4d70a4b27bd49dfc4d5, type: 3}
+    - {fileID: 8300000, guid: b1ab0654ae19f42d78e1317796a7b167, type: 3}
+    - {fileID: 8300000, guid: c0ea6e74e1adb45b2889010efcb2c8bf, type: 3}
+    Far: {fileID: 8300000, guid: 6c0d2e7655cf841bf99e301dbe5f7ea0, type: 3}
+  - Waves:
+    - {fileID: 8300000, guid: 3877ede76c83f4b78970040c6075ea23, type: 3}
+    - {fileID: 8300000, guid: 3f215c4cae8f3407980df109368d199b, type: 3}
+    - {fileID: 8300000, guid: b3c5e018246f34b209463cdc1a7091ab, type: 3}
+    - {fileID: 8300000, guid: f8a129feddf7141dd9914b4bbe858dcc, type: 3}
+    - {fileID: 8300000, guid: c815894cdbb29490eb6b43f8afb81dd6, type: 3}
+    - {fileID: 8300000, guid: 8f89d4bfe065f41f8b42c2f19f3036f1, type: 3}
+    - {fileID: 8300000, guid: 74b6692d2c9a144ab8c4aed034ef2f0c, type: 3}
+    - {fileID: 8300000, guid: f0e9512f4a52b41c1911457b12b851f7, type: 3}
+    Far: {fileID: 8300000, guid: de2e5b23b2520455f84e34baa8d23e24, type: 3}
+  Wind: {fileID: 8300000, guid: 59506d68514bb447dad2bda28bce231b, type: 3}
+  Rub: {fileID: 8300000, guid: b1feb3100a1ef499a96bd62fd815b869, type: 3}
+  Gulls:
+  - {fileID: 8300000, guid: 2d4e8e0815fd441ffb6dbe441f0c6d5f, type: 3}
+  - {fileID: 8300000, guid: 4dfdda417fa904893944049ef4d34933, type: 3}
+  - {fileID: 8300000, guid: 6366db188481243da9e4d63486a64be7, type: 3}
+  - {fileID: 8300000, guid: 666a74736e9694bceab0138e76dddfa1, type: 3}
+  - {fileID: 8300000, guid: 7191e0d48a23441a990d5ea54179ecef, type: 3}
+  - {fileID: 8300000, guid: ddc0b9f5952114a6f874ea632c4235c3, type: 3}
+  Clicks:
+  - {fileID: 8300000, guid: 1465ba8ab29b041d1ae90219e217c98a, type: 3}
+  - {fileID: 8300000, guid: 091763b427dcb4662970df0fe57eb54a, type: 3}
+  - {fileID: 8300000, guid: 6826056ca08cf449eb0e26a6d313c8b0, type: 3}
+  - {fileID: 8300000, guid: 0dabe3000181a46a9bbe166484944533, type: 3}
+  - {fileID: 8300000, guid: c7b11d5229e01426c9d4940d5c439865, type: 3}
+  Thuds:
+  - {fileID: 8300000, guid: 75d3b71ba85134fb6ad2b5ee6f55cb8c, type: 3}
+  - {fileID: 8300000, guid: c5d7b8c4554ef40e5b746fbeb78bef1e, type: 3}
+  - {fileID: 8300000, guid: 2337aee90f909487da3026be7511f941, type: 3}
+  - {fileID: 8300000, guid: 3f73f782aa46448dfa8035da00a459db, type: 3}
+  Creaks:
+  - {fileID: 8300000, guid: a9a77740ffbc145a69798ea1d6b63799, type: 3}
+  - {fileID: 8300000, guid: e557da2187b494677a529b9f3debf622, type: 3}
+  - {fileID: 8300000, guid: 616ea1f04196240edb93d81c296d913e, type: 3}
+  - {fileID: 8300000, guid: e84f31109f9cc4094acba794b6bfac64, type: 3}
+  Skips:
+  - {fileID: 8300000, guid: 33199d27357ef46c9a6deed25d089fd5, type: 3}
+  - {fileID: 8300000, guid: ec15da8aa02bd40d88364db72621200f, type: 3}
+  - {fileID: 8300000, guid: 6b8d81ef98d1b409bac09b382d5fcb9a, type: 3}
+  - {fileID: 8300000, guid: 9e66d2ef369ad4ce0802faeb1b29b0cc, type: 3}
+  Plops:
+  - {fileID: 8300000, guid: cd0929c8722ae428ebb3d62fd9190ed6, type: 3}
+  - {fileID: 8300000, guid: 082e09c09f5df49cc86f1b1dd249c2d8, type: 3}
+  - {fileID: 8300000, guid: e7a2127cf558a402baafc180bc379c21, type: 3}
+  SanderlingCalls:
+  - {fileID: 8300000, guid: 9867120e41c5245c38f91e6d860519f2, type: 3}
+  - {fileID: 8300000, guid: 242633f0696744e4cae1a2dddb27f982, type: 3}
+  - {fileID: 8300000, guid: 71d399b853de34aaca88d84c21e50e62, type: 3}
+  - {fileID: 8300000, guid: 3083b0414767c4a5bb64df5a15e1394a, type: 3}
+  - {fileID: 8300000, guid: f3966527378794b3786e37a90be6fd60, type: 3}
+  - {fileID: 8300000, guid: 3a819fe60b8d94d33812844042dfdb6d, type: 3}
+  SanderlingFlush:
+  - {fileID: 8300000, guid: d3c197f47733a4f0b9922f40c0addb98, type: 3}

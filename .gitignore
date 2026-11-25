@@ -1,0 +1,22 @@
+.DS_Store
+unity/[Ll]ibrary/
+unity/[Tt]emp/
+unity/[Oo]bj/
+unity/[Bb]uild/
+unity/[Bb]uilds/
+unity/[Ll]ogs/
+unity/[Uu]ser[Ss]ettings/
+unity/[Mm]emoryCaptures/
+unity/[Rr]ecordings/
+unity/Screenshots/
+unity/*.csproj
+unity/*.sln
+unity/.vs/
+unity/.idea/
+*.blend1
+*.blend2
+__pycache__/
+tools/display-mode
+# the purchased arm pack, should someone put it back: never commit it
+unity/Assets/FPCivilianArms/*
+!unity/Assets/FPCivilianArms/README.md
