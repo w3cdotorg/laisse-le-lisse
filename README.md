@@ -23,6 +23,9 @@ Both versions are on the [Releases](../../releases/latest) page:
 
 - **macOS** (Apple Silicon Mac, macOS 13 or later): `LaisseLeLisse-…-macOS-AppleSilicon.zip`
 - **Windows** (64-bit, a Direct3D 11 graphics card): `LaisseLeLisse-…-Windows-x64.zip`
+- **Linux**: no native version yet. The Windows version runs under Wine with DXVK (that is how it
+  was tried, on an Android handheld), so Proton or Wine on a PC with a Vulkan graphics card
+  should run it. It has not been tried on a Linux PC: an issue saying how it went is welcome.
 
 ### First launch on macOS
 
